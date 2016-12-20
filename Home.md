@@ -1,7 +1,5 @@
-## Quick Start
-[Quick Start](QuickStart)
+* [Overview](Overview)
+* [Quick Start](QuickStart)
 
-## Overview
-[Overview](Overview)
 
 
