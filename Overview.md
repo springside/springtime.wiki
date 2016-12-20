@@ -1,8 +1,8 @@
 ## 1. 设计原则
 
-* 兼顾简单与高效，支持跨语言的传输层
-* 使用Java定义IDL的契约式编程，无代码生成，贴近SpringBoot RESTful的开发体验
-* 比Spring Cloud 更好的服务路由与治理能力
+* 兼顾简单与高效，支持跨语言的传输层。
+* 使用Java定义IDL的契约式编程，无代码生成，贴近SpringBoot RESTful的开发体验。
+* 比Spring Cloud 更好的服务路由与治理能力。
 
 
 
@@ -14,7 +14,7 @@
 
 Netty的封装较为低级，为了快速投入生产，使用Jetty支持。
 
-为性能考虑，不直接使用Servlet/Spring MVC体系，而是直接实现Jetty的Handler。
+为性能考虑，不直接使用Servlet/Spring MVC体系，而是实现Jetty的Handler。
 
 ### 2.2 负载协议
 
