@@ -1,7 +1,7 @@
 ## 1. 设计原则
 
 * 兼顾简单与高效，支持跨语言的传输层。
-* 使用Java定义IDL的契约式编程，无代码生成，贴近SpringBoot RESTful的开发体验。
+* 契约式编程，使用Java定义IDL，无代码生成，贴近SpringBoot RESTful的开发体验。
 * 比Spring Cloud 更好的服务路由与治理能力。
 
 
