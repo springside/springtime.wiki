@@ -36,7 +36,7 @@ Java IDL，在接口上使用annotation定义服务，集成Swagger提供在线�
 
 无代码生成过程，通过Java Proxy/CGLib反射/Jackson ProtocolBuf等技术实现框架。
 
-深度集成SpringBoot，同时应用里可继续运行传统RESTful与Web页面。
+深度集成SpringBoot，应用里可继续运行传统RESTful与Web页面。
 
 ## 4. 服务路由与治理能力
 
