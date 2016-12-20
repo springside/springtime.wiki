@@ -4,6 +4,8 @@
 * Java First（无代码生成），契约式编程，贴近SpringBoot Restful的开发体验
 * 比Spring Cloud 更好的服务路由与治理能力
 
+
+
 ## 2. 传输层设计
 
 ### 2.1 传输协议
@@ -23,6 +25,8 @@ Netty的封装较为低级，为了快速投入生产，使用Jetty支持。
 以Java为主，HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
 
 Java语言的服务路由功能在客户端实现，而其他语言必须通过Proxy。
+
+
 
 ## 3. Java First契约式编程 与 SpringBoot开发体验。
 
