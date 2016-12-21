@@ -6,7 +6,7 @@
 
 ## 2. 总体架构
 
-https://github.com/springside/springtime/blob/master/doc/architecture.jpg?raw=true
+![总体架构](https://github.com/springside/springtime/blob/master/doc/architecture.jpg?raw=true)
 
 
 ## 3. 传输层设计
@@ -35,6 +35,11 @@ Java语言的服务路由功能在客户端实现。
 
 有条件的客户端自己实现本地Proxy与中央Proxy集群间的高可用切换，没条件的客户端，只使用中央Proxy集群。
 
+### 3.4 同步/异步
+
+支持同步接口，同时支持基于Future的异步接口，基于Callback的异步接口。
+
+可能会支持基于Quasar的协程实现。
 
 ## 4. Java First契约式编程 与 SpringBoot开发体验。
 
@@ -67,4 +72,4 @@ Java IDL，在接口上使用annotation定义服务，集成Swagger提供在线�
 
 ### 6. 开发周期
 
-https://github.com/springside/springtime/blob/master/doc/architecture.jpg?raw=true
+![开发周期](https://github.com/springside/springtime/blob/master/doc/lifecycle.jpg?raw=true)
