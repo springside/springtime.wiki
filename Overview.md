@@ -23,17 +23,21 @@ Netty的封装较为低级，为了快速投入生产，使用Jetty支持。
 
 简单通用的JSON，二进制的ProtocolBuf。
 
-为了达成 Java First无生成代码的设计原则，均使用Jackson实现(Jackson暂只支持Protocolbuf v2，同时要考虑输出PB IDL供其他语言使用)
+为了达成 Java First无生成代码的设计原则，均使用Jackson实现(Jackson暂只支持Protocolbuf v2)
 
 ### 3.3 跨语言实现
 
-以Java为主，HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
+#### 3.3.1 传输层
+HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
 
+其他语言需要按文档拼装相应的JSON负载，并放入规范需要的Http Headers。
+
+也可以使用swagger来生成其他语言的JSON负载，以及Jackson输出PB IDL供其他语言使用。
+
+#### 3.3.2 服务治理
 Java语言的服务路由功能在客户端实现。
 
-而其他语言必须通过Proxy（基于Jetty，与Netty相比在异步多路复用上有不足）
-
-有条件的客户端自己实现本地Proxy与中央Proxy集群间的高可用切换，没条件的客户端，只使用中央Proxy集群。
+而其他语言必须通过Proxy（基于Jetty，与Netty相比在异步多路复用上有不足）。可直接使用中央Proxy集群，也可以自行实现该语言的本地Proxy与中央Proxy集群间的高可用切换。
 
 ### 3.4 同步/异步
 
