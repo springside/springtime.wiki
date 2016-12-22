@@ -50,7 +50,7 @@ HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
 
 ### 4.2 Java First IDL
 
-在Java接口上使用扩展的Swagger annotation定义服务.
+在Java接口上使用定制扩展的Swagger annotation定义服务.
 
 Swagger提供在线测试与文档中心功能。同时还有Java写的代码生成器，在真正需要时可考虑使用。
 
