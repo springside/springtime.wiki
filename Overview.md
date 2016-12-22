@@ -15,7 +15,7 @@
 
 简单通用的HTTP/HTTPS，支持多路复用与头压缩的HTTP/2。
 
-Netty的封装较为低级，为了快速投入生产，使用Jetty支持。
+Netty对HTTP2的封装较为低级，为了快速投入生产，使用Jetty。
 
 为性能考虑，不直接使用Servlet/Spring MVC体系，而是实现Jetty的Handler。
 
@@ -87,7 +87,8 @@ Swagger提供在线测试与文档中心功能。同时还有Java写的代码生
 * 安全中心
 
 ### 5.5 跨语言支持
-Java客户端的服务路由功能在客户端实现。
+
+Java客户端中自带服务路由功能。
 
 而其他语言必须通过Proxy（基于Jetty，与Netty相比在异步多路复用上有不足）。
 
