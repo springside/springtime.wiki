@@ -52,9 +52,11 @@ HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
 
 在Java接口上使用定制扩展的Swagger annotation定义服务.
 
-Swagger提供在线测试与文档中心功能。同时还有Java写的代码生成器，在真正需要时可考虑使用。
+Swagger提供在线测试与文档中心。
 
 无代码生成过程，通过Java Proxy/CGLib快速反射/Jackson ProtocolBuf等技术实现框架。
+
+同时Swagger也有Java版的代码生成器作为备选。
 
 ### 4.3 SpringBoot集成
 
