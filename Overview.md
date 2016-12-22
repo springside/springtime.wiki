@@ -50,15 +50,15 @@ HTTP/HTTP2/JSON/ProtocolBuf均有跨语言实现。
 
 ### 4.2 Java First IDL
 
-在Java接口上使用Swagger annotation定义服务.
+在Java接口上使用扩展的Swagger annotation定义服务.
 
-Swagger提供在线测试与文档中心功能,Swagger有代码生成机制，在真正需要时可考虑使用。
+Swagger提供在线测试与文档中心功能。同时还有Java写的代码生成器，在真正需要时可考虑使用。
 
-无代码生成过程，通过Java Proxy/CGLib反射/Jackson ProtocolBuf等技术实现框架。
+无代码生成过程，通过Java Proxy/CGLib快速反射/Jackson ProtocolBuf等技术实现框架。
 
 ### 4.3 SpringBoot集成
 
-深度集成SpringBoot，应用里可继续运行传统RESTful与Web页面。
+深度集成SpringBoot，应用里可继续运行传统RESTful，Web页面，运维用API。
 
 ## 5. 服务路由与治理能力
 
