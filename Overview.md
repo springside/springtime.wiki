@@ -1,7 +1,7 @@
 ## 1. 设计原则
 
 * 兼顾简单与性能，支持跨语言的传输层。
-* 契约式编程，使用Java定义IDL，无代码生成，贴近SpringBoot RESTful的开发体验。
+* 契约式编程，Java First IDL，无代码生成，贴近SpringBoot RESTful的开发体验。
 * 比Spring Cloud 更好的服务路由与治理能力。
 
 ## 2. 总体架构
@@ -76,17 +76,25 @@ Swagger提供在线测试与文档中心功能,Swagger有代码生成机制，�
 * 降级: 拒绝服务/服务端降级函数
 * 健康度检查: 容器健康度/服务自定义健康度
 
-### 5.3 体系集成
-* 配置中心集成
-* 分布式调用链监控系统集成
+### 5.3 服务治理中心
+* DashBoard
+* 服务配置(针对服务的配置如路由，超时等)
+* 文档中心
 
-### 5.4 跨语言支持
-Java语言的服务路由功能在客户端实现。
+### 5.4 体系集成
+* 配置中心(针对业务的配置和开关)
+* 分布式调用链监控系统
+* 安全中心
+
+### 5.5 跨语言支持
+Java客户端的服务路由功能在客户端实现。
 
 而其他语言必须通过Proxy（基于Jetty，与Netty相比在异步多路复用上有不足）。
 
-可直接使用中央Proxy集群，也可以自行实现该语言的本地Proxy与中央Proxy集群间的高可用切换逻辑。
+可直接使用中央Proxy集群，也可以使用本地Proxy实现去中心化，但需要自行实现本地Proxy与中央Proxy集群间的切换逻辑保证高可用性。
 
 ### 6. 开发生命周期
 
 ![开发生命周期](https://raw.githubusercontent.com/springside/springside.github.com/master/docs/springtime/lifecycle.png)
+
+框架必须对整个生命周期提供支持，充分利用IDL提供各种能力，包括MockServer，压测客户端等。
