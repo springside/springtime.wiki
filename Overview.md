@@ -6,7 +6,7 @@
 
 ## 2. 总体架构
 
-![总体架构](https://github.com/springside/springtime/blob/master/doc/architecture.jpg?raw=true)
+![总体架构](https://raw.githubusercontent.com/springside/springside.github.com/master/docs/springtime/architure.png)
 
 
 ## 3. 传输层设计
@@ -89,4 +89,4 @@ Java语言的服务路由功能在客户端实现。
 
 ### 6. 开发生命周期
 
-![开发生命周期](https://github.com/springside/springtime/blob/master/doc/lifecycle.jpg?raw=true)
+![开发生命周期](https://raw.githubusercontent.com/springside/springside.github.com/master/docs/springtime/lifecycle.png)
