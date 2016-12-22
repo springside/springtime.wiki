@@ -58,7 +58,7 @@ Swagger提供在线测试与文档中心功能。同时还有Java写的代码生
 
 ### 4.3 SpringBoot集成
 
-深度集成SpringBoot，应用里可继续运行传统RESTful，Web页面，运维用API。
+深度集成SpringBoot，应用里可继续基于嵌入式的Jetty与Spring MVC，运行传统RESTful，Web页面，运维API。
 
 ## 5. 服务路由与治理能力
 
