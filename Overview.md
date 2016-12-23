@@ -15,7 +15,7 @@
 
 简单通用的HTTP/HTTPS，支持多路复用与头压缩的HTTP/2。
 
-Netty4.1对HTTP2的封装较为低级，为了快速投入生产，使用[Jetty](https://www.eclipse.org/jetty/documentation/9.3.x/http2.html)。
+Netty4.1对HTTP2的封装较为低级，观摩了一下[gRPC](https://github.com/grpc/grpc-java)的代码后，为了快速投入生产，使用[Jetty](https://www.eclipse.org/jetty/documentation/9.3.x/http2.html)。
 
 为性能考虑，不直接使用Servlet/Spring MVC体系，而是实现Jetty的Handler。
 
@@ -40,7 +40,7 @@ HTTP/HTTP2/JSON/ProtoBuf均有跨语言实现。
 
 支持同步接口，同时支持基于Future的异步接口，基于Callback的异步接口。
 
-（未来可考虑支持基于Quasar的协程实现）
+（未来可考虑支持基于[Quasar](https://github.com/puniverse/quasar)的协程实现）
 
 ## 4. Java First契约式编程 与 SpringBoot开发体验
 
@@ -52,7 +52,7 @@ HTTP/HTTP2/JSON/ProtoBuf均有跨语言实现。
 
 在Java接口上使用定制扩展的[Swagger Annotation](https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X)定义服务.
 
-Swagger提供在线测试与文档中心。
+[Swagger](https://swagger.io/tools/)提供在线测试与文档中心。
 
 无代码生成过程，通过Java Proxy/CGLib快速反射/Jackson ProtocolBuf等技术实现框架。
 
