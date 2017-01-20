@@ -1,6 +1,6 @@
 ## 1. 设计原则
 
-* 兼顾简单与性能，支持跨语言的传输层。
+* 兼顾简单与性能，而且跨语言的传输层。
 * 契约式编程，Java First IDL，无代码生成，贴近SpringBoot RESTful的开发体验。
 * 比[Spring Cloud](http://projects.spring.io/spring-cloud/) 更好的服务路由与治理能力。
 
